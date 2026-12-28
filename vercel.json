@@ -1,0 +1,6 @@
+{
+  "rerites":
+  [
+    {"source":"/(.*)", "destination":"/api/index.py"}
+  ]
+}
